@@ -1,10 +1,10 @@
 {
-  "versionCode": 104,
-  "versionName": "2.02",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.02/Hydraulic-Pressure-Calculator-2.02.apk",
-  "sha256": "6379bcb28267717f9df7a161f8f98d52313f51dac41bb184d5bcaa301d5f3d49",
-  "releaseDate": "2026-12-02T16:43:37Z",
-  "releaseNotes": "Performans Tablosu ifadeleri ve PDF ekleri duzeltildi",
-  "releaseNotesEn": "Performance Table labels and PDF suffix fixes",
+  "versionCode": 105,
+  "versionName": "2.03",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.03/Hydraulic-Pressure-Calculator-2.03.apk",
+  "sha256": "0aff6ba517661de4f2f71175d10a61639665cb77e75d112e1e638166e3ecf010",
+  "releaseDate": "2026-12-02T16:47:14Z",
+  "releaseNotes": "Menude Performans Tablosu Yukle",
+  "releaseNotesEn": "Menu shows Upload Performance Table",
   "minimumSupportedVersionCode": 0
 }

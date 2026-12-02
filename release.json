@@ -1,10 +1,10 @@
 {
-  "versionCode": 107,
-  "versionName": "2.05",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.05/Hydraulic-Pressure-Calculator-2.05.apk",
-  "sha256": "ef3e8f15f88f733f3c376695df6d960c1da3c57636d03697e5d705c928fc831e",
-  "releaseDate": "2026-12-02T18:01:35Z",
-  "releaseNotes": "Secilen bildirim saatinde yaklasan veya suresi gecen ekipmanlar icin her gun bildirim gelir.",
-  "releaseNotesEn": "Daily notification at the chosen time for equipment due soon or overdue.",
+  "versionCode": 108,
+  "versionName": "2.06",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.06/Hydraulic-Pressure-Calculator-2.06.apk",
+  "sha256": "17bfc9a33a4c33d50e30b10455d828bbcedec7c0901987021c59469f9f4a398d",
+  "releaseDate": "2026-12-02T18:28:08Z",
+  "releaseNotes": "Uygulama adi FieldKit oldu, yeni logo.",
+  "releaseNotesEn": "App renamed to FieldKit, new logo.",
   "minimumSupportedVersionCode": 0
 }

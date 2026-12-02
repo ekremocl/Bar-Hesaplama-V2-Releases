@@ -1,10 +1,10 @@
 {
-  "versionCode": 94,
-  "versionName": "1.93",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.93/Hydraulic-Pressure-Calculator-1.93.apk",
-  "sha256": "2246d0a8612467c787102ebdf480f8548871fa2f3d3244a3ecf1089f11b3034c",
-  "releaseDate": "2026-11-26T18:03:58Z",
-  "releaseNotes": "Toplu kalici silme onay penceresi butonlari duzeltildi",
-  "releaseNotesEn": "Fixed bulk delete confirm dialog buttons",
+  "versionCode": 95,
+  "versionName": "1.94",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.94/Hydraulic-Pressure-Calculator-1.94.apk",
+  "sha256": "415e4f5791c6119378323a85a13d99c9aef47b59f120ba863655d2bf27720270",
+  "releaseDate": "2026-12-02T13:01:58Z",
+  "releaseNotes": "Yeni: Saha Araclari icinde Belge Tarama. Kamera veya galeriden belge al, koseler otomatik bulunur, perspektif duzeltilir, cok sayfali PDF olusturulur.",
+  "releaseNotesEn": "New: Document Scan under Field Tools. Capture or pick documents, corners auto-detected, perspective corrected, multi-page PDF export.",
   "minimumSupportedVersionCode": 0
 }

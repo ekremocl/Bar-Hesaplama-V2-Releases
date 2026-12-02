@@ -1,10 +1,10 @@
 {
-  "versionCode": 95,
-  "versionName": "1.94",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.94/Hydraulic-Pressure-Calculator-1.94.apk",
-  "sha256": "415e4f5791c6119378323a85a13d99c9aef47b59f120ba863655d2bf27720270",
-  "releaseDate": "2026-12-02T13:01:58Z",
-  "releaseNotes": "Yeni: Saha Araclari icinde Belge Tarama. Kamera veya galeriden belge al, koseler otomatik bulunur, perspektif duzeltilir, cok sayfali PDF olusturulur.",
-  "releaseNotesEn": "New: Document Scan under Field Tools. Capture or pick documents, corners auto-detected, perspective corrected, multi-page PDF export.",
+  "versionCode": 96,
+  "versionName": "1.95",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.95/Hydraulic-Pressure-Calculator-1.95.apk",
+  "sha256": "d2d61390d57e7392df51f3b8ec3d7995835fb7f252139c5b2f2b9bd202429117",
+  "releaseDate": "2026-12-02T13:28:48Z",
+  "releaseNotes": "Belge Tarama: cok asamali belge ve dort kose algilama, guven puani, canli kamera cercevesi.",
+  "releaseNotesEn": "Document Scan: multi-stage document and corner detection, confidence score, live camera outline.",
   "minimumSupportedVersionCode": 0
 }

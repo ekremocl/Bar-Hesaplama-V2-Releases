@@ -1,10 +1,10 @@
 {
-  "versionCode": 108,
-  "versionName": "2.06",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.06/Hydraulic-Pressure-Calculator-2.06.apk",
-  "sha256": "17bfc9a33a4c33d50e30b10455d828bbcedec7c0901987021c59469f9f4a398d",
-  "releaseDate": "2026-12-02T18:28:08Z",
-  "releaseNotes": "Uygulama adi FieldKit oldu, yeni logo.",
-  "releaseNotesEn": "App renamed to FieldKit, new logo.",
+  "versionCode": 109,
+  "versionName": "2.07",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.07/Hydraulic-Pressure-Calculator-2.07.apk",
+  "sha256": "a8bb4cdc82a87481c1ffa3beb06e989b57bf8e1da964f463ecb856901ee424c4",
+  "releaseDate": "2026-12-02T18:38:13Z",
+  "releaseNotes": "FieldKit logosu duzeltildi.",
+  "releaseNotesEn": "FieldKit logo fixed.",
   "minimumSupportedVersionCode": 0
 }

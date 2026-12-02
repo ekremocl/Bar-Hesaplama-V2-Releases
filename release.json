@@ -1,10 +1,10 @@
 {
-  "versionCode": 101,
-  "versionName": "1.100",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.100/Hydraulic-Pressure-Calculator-1.100.apk",
-  "sha256": "99d37804a1ff96559f6cacb4fa6626c4962e6e30e60021e8723f176100af33fb",
-  "releaseDate": "2026-12-02T15:40:46Z",
-  "releaseNotes": "PDF Yukle penceresinde Silindir Tork Tablosu ve Kaset Tork Tablosu ikonlariyla gosterilir",
-  "releaseNotesEn": "PDF upload dialog shows Cylinder and Cassette Torque Table with icons",
+  "versionCode": 102,
+  "versionName": "2.00",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.00/Hydraulic-Pressure-Calculator-2.00.apk",
+  "sha256": "c74d4c065848256cd65d7732c04f93d14e73d674ac57db36e8db9cdad0509495",
+  "releaseDate": "2026-12-02T16:10:05Z",
+  "releaseNotes": "Kaset ve Silindir ikonlari seffaf arka planla yenilendi",
+  "releaseNotesEn": "Cassette and Cylinder icons refreshed with transparent background",
   "minimumSupportedVersionCode": 0
 }

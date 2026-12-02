@@ -1,10 +1,10 @@
 {
-  "versionCode": 97,
-  "versionName": "1.96",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.96/Hydraulic-Pressure-Calculator-1.96.apk",
-  "sha256": "17c74ff5053361abf35b6672115abd04fe92596588e3e2aafe5418f66a2da2fc",
-  "releaseDate": "2026-12-02T14:19:36Z",
-  "releaseNotes": "Kullanim kilavuzu genisletildi: kayitli PDF degerleri, Ekipman ve Kalibrasyon, bildirimler, Excel/CSV aktarim, Belge Tarama",
-  "releaseNotesEn": "User manual expanded: saved PDF values, Equipment and Calibration, notifications, Excel/CSV import, Document Scan",
+  "versionCode": 98,
+  "versionName": "1.97",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.97/Hydraulic-Pressure-Calculator-1.97.apk",
+  "sha256": "2429ee44b1d3fe2badf732e6328ada1835e4bb1b742d660627fc11d7b5d1d623",
+  "releaseDate": "2026-12-02T14:58:05Z",
+  "releaseNotes": "Yeni: PDF Teknik Dokuman Cevirici (Dosya Araclari). Belge Tarama Dosya Araclari bolumune tasindi.",
+  "releaseNotesEn": "New: PDF Technical Document Translator (File Tools). Document Scan moved to File Tools.",
   "minimumSupportedVersionCode": 0
 }

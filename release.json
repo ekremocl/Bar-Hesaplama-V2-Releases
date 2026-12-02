@@ -1,10 +1,10 @@
 {
-  "versionCode": 99,
-  "versionName": "1.98",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.98/Hydraulic-Pressure-Calculator-1.98.apk",
-  "sha256": "cfe09e5e4a2a5bbad9e414ba196a9ff54fad7eaa7637285e4f99d358dfd757fb",
-  "releaseDate": "2026-12-02T15:13:54Z",
-  "releaseNotes": "Menu ikonlari esitlendi ve netlestirildi, ekipman ikonu degisti, oklar ortalandi.",
-  "releaseNotesEn": "Menu icons unified and sharper, new equipment icon, chevrons centered.",
+  "versionCode": 100,
+  "versionName": "1.99",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v1.99/Hydraulic-Pressure-Calculator-1.99.apk",
+  "sha256": "32503af5b1a71bc57bb6619156473de0a8f8a205a99623cc03ef7e85048db615",
+  "releaseDate": "2026-12-02T15:24:45Z",
+  "releaseNotes": "Silindir ve Kaset ikonlari Gerdirme ve Tork simgeleriyle degisti.",
+  "releaseNotesEn": "Cylinder and Cassette icons replaced with Tensioning and Torque icons.",
   "minimumSupportedVersionCode": 0
 }

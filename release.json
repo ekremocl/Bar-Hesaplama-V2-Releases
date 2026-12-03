@@ -1,10 +1,10 @@
 {
-  "versionCode": 113,
-  "versionName": "2.11",
-  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.11/Hydraulic-Pressure-Calculator-2.11.apk",
-  "sha256": "ee98eaf21f1bd493b4e55015416405784227987961f300bfafba74c4fa107cc4",
-  "releaseDate": "2026-12-03T12:08:29Z",
-  "releaseNotes": "Rapor kimligi duzenlendi, ilk sayfaya Tork/Gerdirme Bolgesi eklendi, uyari yazisi asagi alindi.",
-  "releaseNotesEn": "Tidy report ID, zone column on first page, disclaimer moved lower.",
+  "versionCode": 114,
+  "versionName": "2.12",
+  "apkUrl": "https://github.com/ekremocl/Bar-Hesaplama-V2-Releases/releases/download/v2.12/Hydraulic-Pressure-Calculator-2.12.apk",
+  "sha256": "67b2efc68c50b975fa208ab27dfd175154277503c52d191463c9ffcb0be53f92",
+  "releaseDate": "2026-12-03T12:19:03Z",
+  "releaseNotes": "Uyari yazisi sayfa tasmasi ve bos sayfa sorunu giderildi.",
+  "releaseNotesEn": "Fixed disclaimer overflow causing blank pages.",
   "minimumSupportedVersionCode": 0
 }
